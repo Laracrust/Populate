@@ -19,14 +19,17 @@
 //! }
 //! ```
 
+mod command;
 pub mod error;
 pub mod outcome;
+pub mod provider;
 pub mod report;
 pub mod seeder;
 pub mod step;
 
 pub use error::PopulateError;
 pub use outcome::{Outcome, skip};
+pub use provider::PopulateServiceProvider;
 pub use report::{Report, StepReport};
 pub use seeder::Seeder;
 pub use step::Step;
