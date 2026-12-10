@@ -1,0 +1,18 @@
+use laracrust_populate::Seeder;
+use laravel::db::seeder;
+
+/// Populate the database with records.
+#[seeder]
+pub async fn {{ name }}() -> laravel::Result<()> {
+    Seeder::new("{{ name }}")
+        // Run logic before the steps. Return `laracrust_populate::skip("reason")` to skip the seeder.
+        .before(|| async { Ok(()) })
+        // Each step runs in its own transaction. Return a count, or `skip("reason")`, to report it.
+        .step("Seed records", || async { Ok(()) })
+        // Run logic after every step succeeded.
+        .after(|| async { Ok(()) })
+        .run()
+        .await?;
+
+    Ok(())
+}
