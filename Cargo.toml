@@ -25,3 +25,6 @@ mysql = ["laravel-rust/database-mysql"]
 [dependencies]
 laravel-rust = { version = "0.3", default-features = false }
 thiserror = "2"
+
+[dev-dependencies]
+laracrust-meta-testing = { version = "0.1", path = "../MetaTesting" }
