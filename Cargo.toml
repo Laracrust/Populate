@@ -27,5 +27,4 @@ laravel-rust = { version = "0.7", default-features = false }
 thiserror = "2"
 
 [dev-dependencies]
-# The commit is needed until laracrust-meta-testing 0.2 is on crates.io.
-laracrust-meta-testing = { version = "0.2", git = "https://github.com/Laracrust/MetaTesting", rev = "7c6b0eb6e64e12f94c02a857146d69409b1af10d" }
+laracrust-meta-testing = "0.2"
